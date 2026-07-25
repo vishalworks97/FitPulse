@@ -26,6 +26,11 @@
 [![API](https://img.shields.io/badge/Min%20SDK-26-blue.svg)](https://developer.android.com/about/versions/oreo)
 [![Groq](https://img.shields.io/badge/LLM-Llama%203.3--70B-blueviolet.svg)](https://groq.com)
 [![Status](https://img.shields.io/badge/Status-Active%20Development-brightgreen.svg)]()
+[![Download APK](https://img.shields.io/badge/Download-APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/vishalworks97/FitPulse/raw/master/FitPulse.apk)
+
+<br/>
+
+### 📲 [**Download FitPulse.apk**](https://github.com/vishalworks97/FitPulse/raw/master/FitPulse.apk)
 
 </div>
 
@@ -58,6 +63,23 @@ It's an Android app built in Java, powered by Groq's Llama 3 model for real-time
 | Exercise timer & calorie math | BMI, stats & activity history |
 
 </div>
+
+---
+
+## 📦 Download & Install
+
+Want to try FitPulse without building it yourself?
+
+👉 **[Download FitPulse.apk](https://github.com/vishalworks97/FitPulse/raw/master/FitPulse.apk)**
+
+**To install:**
+1. Download the `.apk` file using the link above
+2. On your Android device, open the downloaded file
+3. If prompted, allow installation from unknown sources (Settings → Security)
+4. Tap **Install**
+
+> Note: FitPulse connects to a personal Firebase and Groq instance used for development/demo purposes. AI responses and data may be limited during heavy testing periods.
+
 ---
 
 ## Features
@@ -66,7 +88,7 @@ It's an Android app built in Java, powered by Groq's Llama 3 model for real-time
 Every recommendation you see — the daily status card, the meal suggestions, the fitness tips — comes from a live call to Groq's Llama 3.3-70B model. We pass in your BMI, calorie budget, dietary preference, and country, and you get advice that actually fits your context. No hardcoded tip arrays, no rotating motivational quotes.
 
 ### 🍽️ Country-Aware Diet Planning
-This was the feature we cared most about. When you tap "AI Recommend" on a meal slot, the app sends your country to Groq as part of the prompt. If you're in Pakistan, you get suggestions like aaloo pratha, halwa puri, and besan cheela — not chicken breast and broccoli. It supports vegetarian and non-vegetarian dietary modes, and you can add any suggested meal directly to your plan.
+This was the feature we cared most about. When you tap "AI Recommend" on a meal slot, the app sends your country to Groq as part of the prompt. If you're in Pakistan, you get suggestions like aaloo paratha, halwa puri, and besan cheela — not chicken breast and broccoli. It supports vegetarian and non-vegetarian dietary modes, and you can add any suggested meal directly to your plan.
 
 ### 🏋️ Workout Tracker with Live Burn Estimation
 Pick any exercise from the library, hit play, and a live chronometer starts running alongside the exercise's animated form guide (loaded via Glide). Calories are calculated in real time using the MET formula: `MET × weight(kg) × time(hours)`. Tap SAVE when you're done and the session is written to Firestore immediately.
@@ -174,8 +196,8 @@ We kept the structure flat on purpose. Deep nesting in Firestore gets messy fast
 
 **1. Clone the repo**
 ```bash
-git clone https://github.com/yourusername/fitpulse.git
-cd fitpulse
+git clone https://github.com/vishalworks97/FitPulse.git
+cd FitPulse
 ```
 
 **2. Firebase setup**
@@ -270,7 +292,8 @@ fitpulse/
 │   │       ├── drawable/          # Icons, shapes, backgrounds
 │   │       ├── raw/               # Lottie JSON animation files
 │   │       └── values/            # Colors, strings, themes
-│   └── google-services.json       # Firebase config (not committed)
+│   ├── google-services.json       # Firebase config (not committed)
+│   └── FitPulse.apk               # Ready-to-install release build
 ├── README.md
 └── .gitignore
 ```
